@@ -23,7 +23,7 @@ const Tickets = ({
 
 
   return (
-    <div className="flex bg-[#F5F5F5] px-10 pb-20 gap-8 flex-col-reverse lg:flex-row">
+    <div className="flex bg-[#F5F5F5] px-3 md:px-10 mx-auto md:mx-0 pb-20 gap-8 flex-col-reverse lg:flex-row">
       <div className="lg:w-[75%]">
         <h2 className="text-[24px] font-semibold text-[#34485A] mb-4 text-center md:text-start">
           Customer Tickets
