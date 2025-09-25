@@ -3,7 +3,7 @@ import backImg from "../../assets/vector1.png";
 
 const Hero = ({ inProgress, resolved }) => {
   return (
-    <div className="flex flex-col md:flex-row text-center px-10 bg-[#F5F5F5] py-20 gap-6">
+    <div className="flex flex-col md:flex-row text-center px-3 md:px-10 bg-[#F5F5F5] py-20 gap-6">
       <div className="flex-1 h-[250px] rounded-[8px] flex relative items-center justify-center bg-gradient-to-tr from-[#632EE3] to-[#9F62F2] p-10">
         <img src={backImg} alt="" className="absolute top-0 left-0" />
         <div>
