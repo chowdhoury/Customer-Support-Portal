@@ -1,4 +1,5 @@
 import "./App.css";
+import Hero from "./Components/Hero/Hero";
 import Nav from "./Components/Nav/Nav";
 
 function App() {
@@ -6,6 +7,7 @@ function App() {
     <>
       <div className="max-w-[1600px] mx-auto">
         <Nav></Nav>
+        <Hero></Hero>
       </div>
     </>
   );
