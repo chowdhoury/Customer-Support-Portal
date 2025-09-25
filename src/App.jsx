@@ -4,6 +4,7 @@ import Hero from "./Components/Hero/Hero";
 import Nav from "./Components/Nav/Nav";
 import Tickets from "./Components/Tickets/Tickets";
 import { toast } from "react-toastify";
+import Footer from "./Components/Footer/Footer";
 
 const fetchTickets = async () => {
   const res = await fetch("/tickets.json");
@@ -51,6 +52,7 @@ function App() {
           resolved={resolved}
           handelResolved={handelResolved}
         ></Tickets>
+        <Footer></Footer>
       </div>
     </>
   );
