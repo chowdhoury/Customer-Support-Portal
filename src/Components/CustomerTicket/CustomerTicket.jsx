@@ -1,11 +1,14 @@
 import React from "react";
 
-const CustomerTicket = ({ ticket }) => {
+const CustomerTicket = ({ ticket, handelInProcess }) => {
   // console.log(ticket)
   const { id, title, description, customer, priority, status, createdAt } =
     ticket;
   return (
-    <div className="bg-[#FFFFFF] p-4 shadow-[0_4px_16px_0_rgba(0,0,0,0.25)] rounded-sm">
+    <div
+      className="bg-[#FFFFFF] p-4 shadow-[0_4px_16px_0_rgba(0,0,0,0.25)] rounded-sm cursor-pointer"
+      onClick={() => handelInProcess(ticket)}
+    >
       <div className="flex justify-between items-center">
         <h3 className="text-[#001931] text-[18px] font-medium">{title}</h3>
         <p className="text-[#0B5E06] font-medium py-1 px-3 rounded-full bg-[#B9F8CF]">
