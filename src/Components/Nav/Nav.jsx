@@ -75,7 +75,7 @@ const Nav = () => {
           </ul>
         </div>
         <a className="btn ml-2 bg-[linear-gradient(125deg,#632EE3_5.68%,#9F62F2_88.38%)] text-[#FFF] font-semibold">
-          <i class="fa-solid fa-plus"></i> New Ticket
+          <i className="fa-solid fa-plus"></i> New Ticket
         </a>
       </div>
     </div>

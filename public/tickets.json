@@ -1,0 +1,137 @@
+[
+  {
+    "id": 1001,
+    "title": "Login issue",
+    "description": "Customer reports being unable to log in despite entering the correct credentials. The error message states 'Invalid username or password.' Clearing cache and resetting the password did not resolve the problem.",
+    "customer": "Alice Johnson",
+    "priority": "High",
+    "status": "Open",
+    "createdAt": "1/10/2024"
+  },
+  {
+    "id": 1002,
+    "title": "Payment failed",
+    "description": "Payment gateway returns an error during checkout. Customer attempted payment using both debit and credit cards but received 'Transaction Declined' each time.",
+    "customer": "Michael Smith",
+    "priority": "Medium",
+    "status": "Open",
+    "createdAt": "2/10/2024"
+  },
+  {
+    "id": 1003,
+    "title": "Password reset email not received",
+    "description": "Customer initiated a password reset, but no email was received. They confirmed checking their inbox, spam, and junk folders without success.",
+    "customer": "Sophia Williams",
+    "priority": "Low",
+    "status": "Open",
+    "createdAt": "3/10/2024"
+  },
+  {
+    "id": 1004,
+    "title": "Error on mobile app",
+    "description": "Customer reports that the mobile app crashes immediately after launching on Android version 12. Reinstallation did not fix the issue.",
+    "customer": "James Anderson",
+    "priority": "High",
+    "status": "Open",
+    "createdAt": "4/10/2024"
+  },
+  {
+    "id": 1005,
+    "title": "Order not delivered",
+    "description": "Customer placed an order 7 days ago but has not received the package. Tracking information shows 'In Transit' without updates for 4 days.",
+    "customer": "Emma Davis",
+    "priority": "High",
+    "status": "Open",
+    "createdAt": "5/10/2024"
+  },
+  {
+    "id": 1006,
+    "title": "Unable to update profile",
+    "description": "Customer cannot update profile details on the dashboard. The 'Save Changes' button remains disabled even after entering valid information.",
+    "customer": "Liam Brown",
+    "priority": "Medium",
+    "status": "Open",
+    "createdAt": "6/10/2024"
+  },
+  {
+    "id": 1007,
+    "title": "Refund request pending",
+    "description": "Customer requested a refund 10 days ago but has not received confirmation or refund status updates. They are concerned about the delay.",
+    "customer": "Olivia Martinez",
+    "priority": "High",
+    "status": "Open",
+    "createdAt": "7/10/2024"
+  },
+  {
+    "id": 1008,
+    "title": "Incorrect billing",
+    "description": "Customer was charged twice for the same subscription plan. The bank statement confirms two identical charges on the same date.",
+    "customer": "William Garcia",
+    "priority": "High",
+    "status": "Open",
+    "createdAt": "8/10/2024"
+  },
+  {
+    "id": 1009,
+    "title": "Slow website performance",
+    "description": "Customer reports that the website is loading pages very slowly, taking more than 20 seconds per request, especially during checkout.",
+    "customer": "Ava Miller",
+    "priority": "Medium",
+    "status": "Open",
+    "createdAt": "9/10/2024"
+  },
+  {
+    "id": 1010,
+    "title": "Feature request",
+    "description": "Customer requested a dark mode option for the web app to improve readability and accessibility during nighttime usage.",
+    "customer": "Ethan Wilson",
+    "priority": "Low",
+    "status": "Open",
+    "createdAt": "10/10/2024"
+  },
+  {
+    "id": 1011,
+    "title": "App notification issue",
+    "description": "Push notifications are not being received on iOS devices. The customer has confirmed that notification permissions are enabled.",
+    "customer": "Isabella Thomas",
+    "priority": "Medium",
+    "status": "Open",
+    "createdAt": "11/10/2024"
+  },
+  {
+    "id": 1012,
+    "title": "Account suspended",
+    "description": "Customer account was suspended without prior warning or explanation. The customer claims no violation of terms of service.",
+    "customer": "Benjamin Lee",
+    "priority": "High",
+    "status": "Open",
+    "createdAt": "12/10/2024"
+  },
+  {
+    "id": 1013,
+    "title": "Invoice not generated",
+    "description": "Customer purchased a service but did not receive an invoice in their email or account dashboard, which is required for reimbursement.",
+    "customer": "Charlotte White",
+    "priority": "Medium",
+    "status": "Open",
+    "createdAt": "13/10/2024"
+  },
+  {
+    "id": 1014,
+    "title": "Chat support unavailable",
+    "description": "Customer tried to access live chat support multiple times, but the option was grayed out and unavailable during business hours.",
+    "customer": "Daniel Harris",
+    "priority": "Low",
+    "status": "Open",
+    "createdAt": "14/10/2024"
+  },
+  {
+    "id": 1015,
+    "title": "Subscription cancellation issue",
+    "description": "Customer attempted to cancel their subscription but keeps receiving renewal charges. They request immediate cancellation and refund.",
+    "customer": "Mia Clark",
+    "priority": "High",
+    "status": "Open",
+    "createdAt": "15/10/2024"
+  }
+]
