@@ -1,10 +1,27 @@
-import React, { use } from "react";
+import React, { use, useState } from "react";
 import CustomerTicket from "../CustomerTicket/CustomerTicket";
 import TaskStatusCard from "../TaskStatusCard/TaskStatusCard";
+import ResolvedCard from "../ResolvedCard/ResolvedCard";
 
-const Tickets = ({ ticketsData, handelInProcess, inProgress, resolved }) => {
+const Tickets = ({
+  ticketsData,
+  handelInProcess,
+  inProgress,
+  resolved,
+  handelResolved,
+}) => {
   const tickets = use(ticketsData);
-  // console.log(tickets);
+  const [newTickets, setNewTickets] = useState(tickets);
+
+  const viewHandel = (inp) => {
+    setNewTickets((prev) => prev.filter((inps) => inps.id !== inp.id));
+  };
+
+  // console.log(newTickets);
+
+
+
+
   return (
     <div className="flex bg-[#F5F5F5] px-10 pb-20 gap-8 flex-col-reverse lg:flex-row">
       <div className="lg:w-[75%]">
@@ -12,7 +29,7 @@ const Tickets = ({ ticketsData, handelInProcess, inProgress, resolved }) => {
           Customer Tickets
         </h2>
         <div className="grid md:grid-cols-2 gap-x-6 gap-y-4">
-          {tickets.map((ticket) => (
+          {newTickets.map((ticket) => (
             <CustomerTicket
               handelInProcess={handelInProcess}
               key={ticket.id}
@@ -31,7 +48,12 @@ const Tickets = ({ ticketsData, handelInProcess, inProgress, resolved }) => {
           </p>
           <div className="flex flex-col gap-4">
             {inProgress.map((inp) => (
-              <TaskStatusCard key={inp.id} inp={inp}></TaskStatusCard>
+              <TaskStatusCard
+                key={inp.id}
+                inp={inp}
+                handelResolved={handelResolved}
+                viewHandel={viewHandel}
+              ></TaskStatusCard>
             ))}
           </div>
         </div>
@@ -42,6 +64,11 @@ const Tickets = ({ ticketsData, handelInProcess, inProgress, resolved }) => {
           <p className={`text-[#627382] ${resolved.length && "hidden"}`}>
             No resolved tasks yet.
           </p>
+          <div className="flex flex-col gap-4">
+            {resolved.map((inp) => (
+              <ResolvedCard key={inp.id} inp={inp}></ResolvedCard>
+            ))}
+          </div>
         </div>
       </div>
     </div>

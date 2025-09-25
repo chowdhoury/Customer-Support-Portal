@@ -11,31 +11,45 @@ const fetchTickets = async () => {
 };
 const ticketsData = fetchTickets();
 
+// console.log(ticketsData);
+
+
 function App() {
+
+
   const [inProgress, setInProgress] = useState([]);
   const [resolved, setResolved] = useState([]);
+
+
   const handelInProcess = (ticket) => {
     if(inProgress.find(tkt => tkt.id === ticket.id)
     ) {
-      toast("Item Already In-Progress");
+      toast("Already In-Progress");
       return
-    } 
+    }
+    toast("In-Progress");
     setInProgress([...inProgress, ticket]);
   }
   // console.log(inProgress);
-  const handelResolved = () => {
-    
+  const handelResolved = (inp) => {
+    // console.log(inp)
+    toast("Resolved")
+    setResolved([...resolved, inp])
+    setInProgress(inProgress.filter(inps=>inps.id!==inp.id))
   }
+
+
   return (
     <>
       <div className="max-w-[1600px] mx-auto">
         <Nav></Nav>
-        <Hero inProgress={inProgress}></Hero>
+        <Hero resolved={resolved} inProgress={inProgress}></Hero>
         <Tickets
           handelInProcess={handelInProcess}
           ticketsData={ticketsData}
           inProgress={inProgress}
           resolved={resolved}
+          handelResolved={handelResolved}
         ></Tickets>
       </div>
     </>
